@@ -1,0 +1,97 @@
+/* ---------- Basic reset and page look ---------- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f3f6fb;
+  color: #1f2a44;
+  padding: 20px;
+}
+
+header { text-align: center; margin-bottom: 24px; }
+header h1 { font-size: 2.4rem; color: #1d4ed8; }
+header p  { color: #55617a; }
+.company  { font-size: 1rem; font-weight: bold; letter-spacing: 1px; }
+.tagline  { margin-top: 8px; }
+
+/* ---------- Search + sort row (Flexbox) ---------- */
+.controls {
+  display: flex;
+  gap: 12px;
+  max-width: 700px;
+  margin: 0 auto 20px;
+}
+.controls input, .controls select {
+  padding: 12px;
+  font-size: 1rem;
+  border: 2px solid #c9d3e6;
+  border-radius: 8px;
+}
+.controls input  { flex: 1; }
+.controls input:focus, .controls select:focus { outline: none; border-color: #1d4ed8; }
+
+#message { text-align: center; font-size: 1.1rem; color: #b91c1c; margin-bottom: 12px; }
+
+/* ---------- Card container (Flexbox, wraps to next row) ---------- */
+#planContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ---------- One pricing card ---------- */
+.card {
+  width: 260px;
+  background: #ffffff;
+  border: 2px solid #e1e7f3;
+  border-radius: 12px;
+  padding: 22px;
+  cursor: pointer;
+  transition: transform 0.25s, box-shadow 0.25s;   /* smooth hover */
+}
+.card:hover { transform: translateY(-6px); box-shadow: 0 10px 22px rgba(29, 78, 216, 0.18); }
+
+.card h2 { font-size: 1.4rem; }
+.price   { font-size: 2rem; font-weight: bold; color: #1d4ed8; margin: 8px 0; }
+.price span { font-size: 0.9rem; font-weight: normal; color: #55617a; }
+.card p  { margin: 4px 0; }
+
+/* Popular plan is highlighted: thick orange border + a badge */
+.card.popular { border: 3px solid #f59e0b; background: #fffbeb; position: relative; }
+.badge {
+  position: absolute; top: -14px; right: 16px;
+  background: #f59e0b; color: #fff;
+  padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: bold;
+}
+
+/* Feature list and yearly price: hidden until shown by JavaScript */
+.features { display: none; margin: 12px 0 0 20px; }
+.features.show { display: block; }
+.yearly { display: none; margin-top: 12px; padding: 8px; background: #dcfce7; border-radius: 6px; font-weight: bold; }
+.yearly.show { display: block; }
+
+/* ---------- Footer ---------- */
+footer {
+  margin-top: 40px;
+  padding: 20px;
+  text-align: center;
+  background: #1f2a44;
+  color: #c9d3e6;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+/* ---------- Media queries (responsive) ---------- */
+/* Tablet: cards become two per row */
+@media (max-width: 768px) {
+  .card { width: calc(50% - 10px); }
+  header h1 { font-size: 2rem; }
+}
+/* Mobile: cards stack one under another, controls stack too */
+@media (max-width: 480px) {
+  .card { width: 100%; }
+  .controls { flex-direction: column; }
+}

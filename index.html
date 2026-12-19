@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page fit phone screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlanPicker - Compare Subscription Plans</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <p class="company">CloudNest Software</p>
+    <h1>PlanPicker</h1>
+    <p class="tagline">Find the subscription plan that fits you. Click a card for features, double-click for the yearly price.</p>
+  </header>
+
+
+  <marquee behavior="scroll" direction="left" scrollamount="5">
+    <p>Explore our plans and find the perfect which fits with your needs!</p>
+  </marquee>
+
+  <!-- Search box and sort dropdown -->
+  <section class="controls">
+    <input type="text" id="searchBox" placeholder="Search by plan name or support level...">
+    <select id="sortSelect">
+      <option value="none">Sort: Default</option>
+      <option value="price">Monthly price (low to high)</option>
+      <option value="storage">Storage (high to low)</option>
+    </select>
+  </section>
+
+  <!-- Messages (errors / no results) appear here -->
+  <p id="message"></p>
+
+  <!-- JavaScript fills this with plan cards -->
+  <main id="planContainer"></main>
+
+  <footer>
+    <p>&copy; 2026 CloudNest Software. All rights reserved.</p>
+    <p>Built by Vedang Kolte | B.Tech CSE, ITM Skills University</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+[
+  {"id":1,"name":"Starter","price":99,"storage":10,"users":1,"support":"Email","popular":false,"features":["10 GB storage","1 user","Email support","UPI & card payments"]},
+  {"id":2,"name":"Solo","price":199,"storage":50,"users":1,"support":"Email","popular":false,"features":["50 GB storage","1 user","Email support","Weekly backups"]},
+  {"id":3,"name":"Basic","price":299,"storage":100,"users":3,"support":"Email","popular":false,"features":["100 GB storage","Up to 3 users","Email support","Daily backups"]},
+  {"id":4,"name":"Education","price":399,"storage":300,"users":30,"support":"Email","popular":false,"features":["300 GB storage","Up to 30 users","Email support","Classroom tools"]},
+  {"id":5,"name":"Plus","price":499,"storage":250,"users":5,"support":"Chat","popular":false,"features":["250 GB storage","Up to 5 users","Chat support","File sharing"]},
+
+  {"id":6,"name":"Pro","price":799,"storage":500,"users":10,"support":"Chat","popular":false,"features":["500 GB storage","Up to 10 users","Chat support","Advanced reports","GST invoice"]},
+
+  {"id":7,"name":"Team","price":1199,"storage":750,"users":20,"support":"Chat","popular":false,"features":["750 GB storage","Up to 20 users","Chat support","Team folders"]},
+  {"id":8,"name":"Business","price":1999,"storage":1000,"users":50,"support":"Phone","popular":false,"features":["1 TB storage","Up to 50 users","Phone support (Hindi & English)","Admin controls","GST invoice"]},
+  {"id":9,"name":"Growth","price":2999,"storage":1500,"users":75,"support":"Phone","popular":false,"features":["1.5 TB storage","Up to 75 users","Phone support (Hindi & English)","API access"]},
+  {"id":10,"name":"Premium","price":4999,"storage":2000,"users":100,"support":"Priority","popular":false,"features":["2 TB storage","Up to 100 users","Priority support","Audit logs","GST invoice"]},
+  {"id":11,"name":"Enterprise","price":7999,"storage":5000,"users":500,"support":"Priority","popular":true,"features":["5 TB storage","Up to 500 users","Priority support","Single sign-on","India data centre"]},
+  {"id":12,"name":"Ultimate","price":14999,"storage":10000,"users":1000,"support":"Dedicated","popular":false,"features":["10 TB storage","Up to 1000 users","Dedicated manager","99.99% uptime","India data centre"]}
+]
